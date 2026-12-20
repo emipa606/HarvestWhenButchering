@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <HWB.CurrentModVersion>Version du mod installée : {0}</HWB.CurrentModVersion>
-  <HWB.WildAnimalFactor>Ressources maximales récupérées sur les animaux sauvages</HWB.WildAnimalFactor>
-  <HWB.WildAnimalFactorTT>Les ressources des animaux sauvages sont généralement pleines au dépeçage, car ils n'ont jamais été traits ni tondus. Baissez ce réglage si vous trouvez cela déséquilibré.</HWB.WildAnimalFactorTT>
+  <HWB.WildAnimalFactor>Ressources maximales récoltées sur les animaux sauvages</HWB.WildAnimalFactor>
+  <HWB.WildAnimalFactorTT>Les ressources des animaux sauvages sont en général pleines au dépeçage, car ils n'ont jamais été traits ni tondus. Baissez ce réglage si vous trouvez cela déséquilibré.</HWB.WildAnimalFactorTT>
 </LanguageData>
